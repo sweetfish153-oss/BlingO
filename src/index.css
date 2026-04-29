@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Bungee&family=Outfit:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bungee", system-ui, sans-serif;
+  --font-sans: "Outfit", system-ui, sans-serif;
+  
+  --color-bling-blue: #0E38B1;
+  --color-bling-pink: #F3C9DD;
+  --color-bling-white: #FFFFFF;
+
+  --grid-template-columns-13: repeat(13, minmax(0, 1fr));
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-bling-blue text-bling-white overflow-hidden h-screen w-screen select-none touch-none;
+  }
+}
+
+.bungee {
+  font-family: var(--font-display);
+}
+
+/* Custom scrollbar for sidebars */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(243, 201, 221, 0.5);
+  border-radius: 10px;
+}
